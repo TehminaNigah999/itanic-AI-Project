@@ -1,0 +1,8 @@
+{
+    "dataset": "Titanic",
+    "augmentation_method": "CTGAN",
+    "epochs": 100,
+    "generated_rows": 200,
+    "random_seed": "Not recorded",
+    "note": "Augmentation was performed before train-test splitting."
+}

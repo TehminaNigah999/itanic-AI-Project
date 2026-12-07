@@ -1,0 +1,7 @@
+Quality Check,Result
+Negative Age,6
+Negative Fare,31
+Invalid Passenger Class,0
+Negative SibSp,0
+Negative Parch,0
+Survival Labels,Only 0 and 1
